@@ -1,0 +1,154 @@
+.footerCmp {
+  align-items: center;
+  justify-content: center;
+  background-color: #343c97;
+}
+
+.fContact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  width: 70%;
+  margin-left: 15%;
+  padding: 30px;
+  box-shadow: 0 15px 20px 0 rgb(55 84 170 / 10%);
+  background-color: #6fa6d4;
+  top: -70px;
+  position: relative;
+}
+
+.fIcon {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.fIcon span {
+  font-size: 25px;
+  color: #fff;
+}
+.fCl,
+.fCr p {
+  color: #fff;
+  text-align: center;
+}
+.fButton {
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 11px 35px;
+  font-size: 18px;
+  /* overflow: hidden;
+  position: relative;
+  font-family: Montserrat, sans-serif;
+  transform: perspective(1px) translateZ(0px); */
+  background: rgb(255, 66, 141);
+
+  font-weight: 700;
+  /* white-space: nowrap; */
+  border-radius: 3px;
+  text-transform: capitalize;
+  cursor: pointer;
+  /* transition-duration: 0.3s;
+  transition-property: color; */
+}
+
+/* .fButton::before {
+  top: 50%;
+  left: 50%;
+  width: 600px;
+  height: 600px;
+  content: '';
+  z-index: -1;
+  position: absolute;
+  transform: translate(-50%, -50%) scale(0);
+  background: rgb(52, 60, 151);
+  transition: transform 0.5s ease 0s;
+  border-radius: 50%;
+  transform-origin: center center;
+} */
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  overflow: hidden;
+  width: 100%;
+  position: absolute;
+  background-color: #343c97;
+  border-bottom: 1px solid lightgray;
+  /* width: max-content; */
+  padding-bottom: 30px;
+}
+
+.cInfoItem {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 300;
+  color: lightgray;
+  font-weight: 500;
+}
+
+.cContact {
+  margin-left: 20px;
+  color: lightgray;
+}
+
+.footer li {
+  list-style: none;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.footerIcons {
+  display: inline-block;
+  margin-right: 10px;
+  transition: all 0.5s linear;
+}
+
+.paragraphFooter {
+  color: #808080;
+  display: grid;
+  grid-column: 5/1;
+  justify-items: center;
+  padding: 30px 0px;
+}
+
+.paragraphFooter > *:hover {
+  transition: all 0.5s linear;
+  color: #fff;
+}
+
+@media screen and (max-width: 480px) {
+  .footerCmp {
+    margin-top: 150px;
+  }
+  .footer {
+    flex-direction: column;
+  }
+  .fCl,
+  .fCr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .fCl {
+    margin-bottom: 50px;
+  }
+  .fIcon span {
+    font-size: 20px;
+    text-align: center;
+  }
+  .fButton {
+    padding: 11px 20px;
+    font-size: 15px;
+  }
+  .cInfoItem {
+    margin-bottom: 10px;
+  }
+  .paragraphFooter {
+    text-align: center;
+  }
+}

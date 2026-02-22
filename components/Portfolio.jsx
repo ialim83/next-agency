@@ -1,0 +1,26 @@
+import React from 'react';
+import styles from '../styles/Portfolio.module.css';
+import { products } from '../data';
+import PortfolioList from './PortfolioList';
+
+function Portfolio() {
+  return (
+    <div className={styles.pl} id="portfolio">
+      <div className={styles.plTexts}>
+        <h1 className={styles.plTitle}>Create & inspire. Its Alim</h1>
+        <p className={styles.plDesc}>
+          Alim is creative portfolio that your work has been waiting for.
+          Beautiful homes, stunning portfolio styles & a whole lot more awaits
+          inside.
+        </p>
+      </div>
+      <div className={styles.plList}>
+        {products.map((item) => (
+          <PortfolioList key={item.id} img={item.img} link={item.link} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default Portfolio;

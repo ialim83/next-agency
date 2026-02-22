@@ -1,0 +1,95 @@
+.a {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.aLeft {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 100%;
+}
+
+.aRight {
+  flex: 1;
+}
+.aCard.bg {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  background-color: #343c97;
+}
+.aCard {
+  width: 60%;
+  height: 10vh;
+  border-radius: 5px;
+  background-color: goldenrod;
+  position: relative;
+  overflow: hidden;
+}
+
+.aImg {
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.aAwardImg {
+  border-radius: 20px;
+}
+
+.aTitle {
+  font-weight: 500;
+  color: #ffd700;
+}
+
+.aSub {
+  margin: 20px 0;
+  color: #fff;
+}
+
+.aDesc {
+  color: #fff;
+}
+
+.aAward {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.aAwardText {
+  width: 70%;
+  color: #fff;
+}
+
+.aAwardTitle {
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 480px) {
+  .a {
+    flex-direction: column;
+    text-align: center;
+    margin-top: 50px;
+  }
+  .aLeft {
+    width: 100%;
+    /* padding: 20px; */
+  }
+  .aCard {
+    height: 35vh;
+  }
+  /* .aCard.bg, */
+  .aAward {
+    display: none;
+  }
+  .aRight {
+    padding: 20px;
+  }
+}

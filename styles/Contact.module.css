@@ -1,0 +1,127 @@
+.c {
+  height: 100vh;
+  background-color: #222;
+  /* background-color: #622eee; */
+  position: relative;
+}
+
+.cBg {
+  width: 20px;
+  height: 100%;
+  background-color: #59b256;
+  position: absolute;
+}
+
+.cWrapper {
+  padding: 50px;
+  display: flex;
+}
+
+.cLeft {
+  flex: 1;
+}
+
+.cRight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cTitle {
+  font-size: 60px;
+  width: 80%;
+  color: #ffd700;
+}
+
+.cInfoItem {
+  display: flex;
+  align-items: center;
+  margin: 50px 0px;
+  font-weight: 300;
+  color: lightgray;
+  font-weight: 500;
+  /* width: 70%; */
+}
+
+.cIcon {
+  width: 30px;
+  height: 30px;
+}
+
+.cContact {
+  margin-left: 20px;
+}
+
+.cDesc {
+  font-weight: 200;
+  color: lightgray;
+}
+
+.cForm {
+  margin-top: 20px;
+}
+
+.cInput {
+  width: 60%;
+  height: 50px;
+  border: none;
+  border-bottom: 1px solid black;
+  margin: 10px 0px;
+  font-size: 14px;
+  padding-left: 10px;
+}
+
+.cTextarea {
+  width: 100%;
+  margin: 10px 0px;
+  font-size: 14px;
+  padding-left: 10px;
+}
+
+.CButton {
+  border: none;
+  padding: 15px;
+  background-color: #59b256;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 480px) {
+  .cWrapper {
+    flex-direction: column;
+    padding: 0px 50px;
+  }
+
+  .cTitle {
+    font-size: 30px;
+  }
+
+  .cInfoItem {
+    margin: 20px 0px;
+    width: 100%;
+  }
+
+  .cDesc {
+    display: none;
+  }
+
+  .cForm {
+    margin-top: 0px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .cInput {
+    width: 35%;
+    height: 40px;
+    margin: 10px;
+    margin-left: 0;
+  }
+
+  .cButton {
+    margin-top: 10px;
+  }
+}

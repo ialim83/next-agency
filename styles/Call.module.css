@@ -1,0 +1,35 @@
+.calCon {
+  height: 80vh;
+}
+.cTa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70vh;
+  background-image: url(../public/img/kHand.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  background-color: rgb(36, 41, 73);
+  /* opacity: 0.5; */
+}
+
+.cTd {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 80%;
+}
+
+.callText {
+  /* color: #fff; */
+}
+.cTitle {
+  color: #fff;
+}
+
+.cTaText {
+  color: #fff;
+}
